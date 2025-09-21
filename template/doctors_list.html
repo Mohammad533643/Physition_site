@@ -1,0 +1,34 @@
+{% extends 'base.html' %}
+{% load static %}
+
+    {% block extera_css %}
+    <link rel="stylesheet" href="{% static 'css/doctors_list.css' %}">
+    {% endblock %}
+    <title>Doctors list</title>
+</head>
+<body>
+ 
+    {% block content %}
+    {% for doctor in doctors %}
+
+    <div class="doctor-card">
+        <div class="doctor-header">
+            <h3>نام و نام خانوادگی: {{ doctor.Full_name }}</h3>
+            <p>شناسه‌ی پزشک: {{ doctor.Physition_id }}</p>
+            <button class="toggle-btn" onclick="this.parentElement.parentElement.classList.toggle('expanded')">جزئیات</button>
+        </div>
+        
+    <div class="doctor-details">
+        <p>تخصص: {{ doctor.Specialty }}</p>
+        <p>سابقه‌ی کاری: {{ doctor.Work_experience }}</p>
+        <p>آدرس: {{ doctor.Addres }}</p>
+        {% if doctor.Consultation_fee %}
+            <p>هزینه ویزیت: {{ doctor.Consultation_fee }} ریال</p>
+        {% else %}
+            <p>هزینه ویزیت: نامشخص</p>
+        {% endif %}
+        <p>شماره تماس: {{ doctor.Phone_number }}</p>
+    </div>
+</div>
+    {% endfor %}
+    {% endblock %}

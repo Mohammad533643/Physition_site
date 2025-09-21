@@ -1,0 +1,48 @@
+.doctor-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    background-color: rgba(203, 235, 235, 0.795);
+    box-shadow: 0 2px 4px #f8faff;
+    width: 50%;
+    margin-right: 25%;
+    margin-top: 1em;
+}
+
+.doctor-header {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.doctor-details {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+}
+
+.doctor-card.expanded .doctor-details {
+    max-height: 500px;
+    padding-top: 10px;
+}
+
+.toggle-btn {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    width: fit-content;
+    margin-top: 10px;
+    transition: background-color 0.2s;
+}
+
+.toggle-btn:hover {
+    background-color: #45a049;
+}
+
+h3, p {
+    margin: 5px 0;
+    font-family: Arial, sans-serif;
+}

@@ -1,0 +1,62 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دکتر یار - رزرو نوبت پزشک</title>
+    <link rel="stylesheet" href="{% static 'css/base.css' %}">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=swap" rel="stylesheet">
+
+    {% block extera_css %}{% endblock %}
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>دکتر یار</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="{% url 'home' %}">خانه</a></li>
+                    <li><a href="{% url 'doctor' %}">پزشکان</a></li>
+                    <li><a href="{% url 'reserv' %}">رزرو نوبت</a></li>
+                    <li><a href="{% url 'call' %}">تماس با ما</a></li>
+                    <li><a href="{% url 'about' %}">درباره ما</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        {% block content%} {% endblock %}
+        <section class="features">
+            <div class="container">
+                <h3>چرا دکتر یار؟</h3>
+                <div class="feature-grid">
+                    <div class="feature-item">
+                        <h4>دسترسی به بهترین پزشکان</h4>
+                        <p>لیست کاملی از پزشکان متخصص و با تجربه در تخصص‌های مختلف.</p>
+                    </div>
+                    <div class="feature-item">
+                        <h4>رزرو سریع و آسان</h4>
+                        <p>نوبت خود را در چند ثانیه و بدون نیاز به تماس تلفنی رزرو کنید.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 دکتر یار. تمامی حقوق محفوظ است.</p>
+            <div class="footer-links">
+                <a href="#">حریم خصوصی</a> |
+                <a href="#">قوانین و مقررات</a> |
+                <a href="#">سوالات متداول</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

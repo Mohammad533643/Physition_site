@@ -1,0 +1,13 @@
+.home-main{
+    width: 60%;
+    margin-right: 20%;
+    margin-top: 2em;
+    background-color: rgba(203, 235, 235, 0.795);
+    border: 2px solid #f8faff;
+    border-radius: 10px;
+    font-family: 'Vazirmatn', sans-serif;
+}
+
+.home-text{
+    padding: 1%;
+}

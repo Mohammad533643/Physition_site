@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    {% block extera_css %}
+    <link rel="stylesheet" href="{% static 'css/home.css' %}">
+    {% endblock %}
+
+    <title>call_with_us</title>
+</head>
+<body>
+    
+    {% block content %}
+        <div class="home-main">
+            <div class="home-text">
+                <p>برای اطلاعات بیشتر درباره عملکرد ما،بیان نظرات،پیشنهادات و یا انتقادات میتوانید به آیدی زیر(در تلگرام) پیام دهید:</p><br>
+                <p>@BA56666551</p>
+            </div>
+        </div>
+    {% endblock %}
+
+</body>
+</html>
